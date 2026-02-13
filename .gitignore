@@ -35,7 +35,5 @@ Thumbs.db
 logs/
 *.log
 
-# Config snapshots (TorchServe)
-config/
-!config/*.yaml
-!config/examples/
+# TorchServe config snapshots (auto-generated)
+config_snapshots/

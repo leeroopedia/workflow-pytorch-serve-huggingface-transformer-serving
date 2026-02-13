@@ -1,0 +1,18 @@
+minWorkers: 1
+maxWorkers: 1
+handler:
+  model_name: distilbert-base-cased-distilled-squad
+  mode: question_answering
+  do_lower_case: true
+  num_labels: 0
+  save_mode: pretrained
+  max_length: 150
+  captum_explanation: true
+  embedding_name: distilbert
+  BetterTransformer: false
+  model_parallel: false
+pt2:
+  compile:
+    enable: true
+    backend: inductor
+    mode: reduce-overhead

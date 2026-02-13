@@ -1,0 +1,18 @@
+minWorkers: 1
+maxWorkers: 1
+handler:
+  model_name: gpt2
+  mode: text_generation
+  do_lower_case: true
+  num_labels: 0
+  save_mode: pretrained
+  max_length: 150
+  captum_explanation: false
+  embedding_name: gpt2
+  BetterTransformer: false
+  model_parallel: false
+pt2:
+  compile:
+    enable: true
+    backend: inductor
+    mode: reduce-overhead
